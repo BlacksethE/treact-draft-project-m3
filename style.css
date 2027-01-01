@@ -1232,18 +1232,6 @@ FAQS
 FOOTER ↓
 
 */
-.footer__column {
-margin-top: -48px;
-display: flex;
-justify-content: space-between;
-flex-wrap: wrap;
-}
-
-.footer__column--title {
-font-weight: 700;
-color: rgb(247, 250, 252);
-line-height: 1.5;   
-}
 
 * {
 margin: 0px;
@@ -1278,15 +1266,19 @@ footer {
   gap: 12px;
 }
 
+
 .footer__column--link {
   color: white;
   text-decoration: none;
   font-size: 14px;
 }
 
+
+
 .footer__column--title {
   color: white;
   font-weight: 700;
+  line-height: 1.5;
   margin-bottom: 12px;
 }
 
@@ -1307,6 +1299,31 @@ footer {
     justify-content: space-between;
     align-items: center;
 }
+
+.footer__bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 64px;
+}
+
+.footer__logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.footer__logo--text,
+.footer__copyright {
+  color: white;
+}
+
+.footer__socials i {
+  color: white;
+  margin-left: 16px;
+}
+
+
 
 /* 
 
